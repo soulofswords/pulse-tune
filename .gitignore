@@ -1,0 +1,39 @@
+# Unreal Engine generated files
+[Bb]inaries/*
+[Ii]ntermediate/*
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.opensdf
+*.NCB
+*.sdf
+*.user
+
+# Generated IDE files
+*.sln
+*.sln.targets
+*.props
+
+# UnrealHeaderTool
+*.generated.h
+*.gen.cpp
+
+# Logs
+*.log
+
+# Marketplace
+*.upk
+*.ucas
+
+# Temporarily generated
+*.ilk
+*.pdb
+
+# User specific
+LocalUser.cs
+LocalUser.h
+
+# GitHub specific
+*.gitignore
