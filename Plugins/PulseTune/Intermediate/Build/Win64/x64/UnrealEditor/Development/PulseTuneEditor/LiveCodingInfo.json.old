@@ -1,0 +1,10 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.PulseTuneEditor.cpp.obj": [
+			"PerModuleInline.gen.cpp.obj",
+			"PulseTuneEditor.cpp.obj",
+			"PulseTuneTests.cpp.obj"
+		]
+	}
+}

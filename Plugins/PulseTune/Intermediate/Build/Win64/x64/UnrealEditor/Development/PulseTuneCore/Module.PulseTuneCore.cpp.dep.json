@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\pulsetunecore\\module.pulsetunecore.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\unreal engine\\pulsetune\\pulsetunedemo\\intermediate\\build\\win64\\x64\\pulsetunedemoeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_6.h.pch",
+        "Includes": [
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\pulsetunecore\\definitions.pulsetunecore.h",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\intermediate\\build\\win64\\unrealeditor\\inc\\pulsetunecore\\uht\\pulsetunecore.gen.cpp",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\source\\pulsetunecore\\public\\pulsetunecore.h",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\intermediate\\build\\win64\\unrealeditor\\inc\\pulsetunecore\\uht\\pulsetunecore.init.gen.cpp",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\pulsetunecore\\permoduleinline.gen.cpp",
+            "g:\\unreal engine\\ue_5.9\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\source\\pulsetunecore\\pulsetunecore.cpp",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\source\\pulsetunecore\\pulsetuneissue.h",
+            "g:\\unreal engine\\pulsetune\\pulsetunedemo\\plugins\\pulsetune\\source\\pulsetunecore\\pulsetunepresets.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

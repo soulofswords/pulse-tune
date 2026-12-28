@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "PulseTune",
+	"Description": "One-click UE5 performance audit: scans a project for settings, asset and logic performance issues, applies safe auto-fixes with one-click revert, and proves the win with a before/after benchmark proof card.",
+	"Category": "Tools",
+	"CreatedBy": "soulofswords",
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "PulseTuneCore",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "PulseTuneEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}

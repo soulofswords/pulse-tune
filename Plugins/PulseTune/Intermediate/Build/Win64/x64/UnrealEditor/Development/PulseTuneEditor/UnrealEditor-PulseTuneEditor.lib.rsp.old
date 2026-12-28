@@ -1,0 +1,14 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/experimental:deterministic
+/DEF
+/NAME:"UnrealEditor-PulseTuneEditor.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"G:/Unreal engine/PulseTune/PulseTuneDemo/Intermediate/Build/Win64/x64/PulseTuneDemoEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.obj"
+"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/Module.PulseTuneEditor.cpp.obj"
+"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/PulseTuneEditor.cpp.obj"
+"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/PulseTuneTests.cpp.obj"
+/OUT:"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/UnrealEditor-PulseTuneEditor.lib"

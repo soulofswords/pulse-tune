@@ -1,0 +1,12 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "UE_5.9",
+	"Category": "Games",
+	"Description": "PulseTune demo project - a deliberately unoptimized UE5 level used to demonstrate the PulseTune one-click optimizer plugin.",
+	"Plugins": [
+		{
+			"Name": "PulseTune",
+			"Enabled": true
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+  "Classes": [],
+  "Structs": [],
+  "Enums": [
+    "EPulseTuneLayer",
+    "EPulseTuneRisk",
+    "EPulseTuneSeverity"
+  ],
+  "Delegates": [],
+  "ScriptNames": {}
+}

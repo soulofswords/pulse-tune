@@ -1,0 +1,13 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.PulseTuneCore.cpp.obj": [
+			"PulseTuneCore.gen.cpp.obj",
+			"PulseTuneCore.init.gen.cpp.obj",
+			"PulseTuneIssue.gen.cpp.obj",
+			"PulseTunePresets.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"PulseTuneCore.cpp.obj"
+		]
+	}
+}

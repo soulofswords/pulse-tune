@@ -1,0 +1,14 @@
+"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Source/PulseTuneEditor/Private/PulseTuneAssetScanner.cpp"
+@"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/PulseTuneEditor.Shared.rsp"
+/FI"G:/Unreal engine/PulseTune/PulseTuneDemo/Intermediate/Build/Win64/x64/PulseTuneDemoEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/FI"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/Definitions.PulseTuneEditor.h"
+/Yu"G:/Unreal engine/PulseTune/PulseTuneDemo/Intermediate/Build/Win64/x64/PulseTuneDemoEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/Fp"G:/Unreal engine/PulseTune/PulseTuneDemo/Intermediate/Build/Win64/x64/PulseTuneDemoEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.pch"
+/Fo"G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/PulseTuneAssetScanner.cpp.obj"
+/experimental:log "G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/PulseTuneAssetScanner.cpp.sarif"
+/sourceDependencies "G:/Unreal engine/PulseTune/PulseTuneDemo/Plugins/PulseTune/Intermediate/Build/Win64/x64/UnrealEditor/Development/PulseTuneEditor/PulseTuneAssetScanner.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

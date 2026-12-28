@@ -1,0 +1,23 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "PulseTuneCore": {
+      "Classes": [],
+      "Structs": [],
+      "Enums": [
+        "EPulseTuneLayer",
+        "EPulseTuneRisk",
+        "EPulseTuneSeverity"
+      ],
+      "Delegates": [],
+      "ScriptNames": {}
+    },
+    "PulseTuneEditor": {
+      "Classes": [],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}
